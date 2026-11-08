@@ -7,6 +7,7 @@ This only impacts video output when the PS2 upscaling option is off and should g
 
 1. Direct, zero-latency output for rendering resolutions that can be sent as-is, avoiding the typical 2 frames of lag.
 2. 480i/576i output over HDMI, this further extends the zero-latency resolutions to everything except 240p.
-3. PAL games no longer lose their bottom rows, preventing an erroneous 0.35% scale on the vertical axis.
-4. Disabled deinterlacing blur on 480i/576i when outputted as 480p/576p, this may make deinterlacing artifacts more apparent but removes vertical blurring.
-5. 240p/288p is cleanly linedoubled to 480p/576p, removing the existing vertical blur and unnecessary deinterlacing artifacts.
+3. Fixed 1080i handling when the PS2 upscaling option is off and 1080i is not enabled in XMB.
+4. PAL games no longer lose their bottom rows, preventing an erroneous 0.35% scale on the vertical axis.
+5. Disabled deinterlacing blur on 480i/576i when outputted as 480p/576p, this may make deinterlacing artifacts more apparent but removes vertical blurring.
+6. 240p/288p is cleanly linedoubled to 480p/576p, removing the existing vertical blur and unnecessary deinterlacing artifacts.
